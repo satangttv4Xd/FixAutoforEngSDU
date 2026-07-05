@@ -1,0 +1,13 @@
+# requirements.txt
+# รายการไลบรารีที่โปรแกรมต้องใช้
+# ติดตั้งทั้งหมดด้วยคำสั่ง:  pip install -r requirements.txt
+
+# Playwright - ใช้ควบคุม Chromium browser (แทน Selenium)
+playwright==1.49.0
+
+# PyInstaller - ใช้แปลงโปรแกรม Python เป็นไฟล์ .exe
+pyinstaller==6.11.1
+
+# หมายเหตุ:
+# - Tkinter มาพร้อม Python อยู่แล้ว ไม่ต้องติดตั้งเพิ่ม
+# - หลังติดตั้งแล้ว ต้องรัน "playwright install chromium" เพื่อโหลดตัว browser

@@ -1,0 +1,519 @@
+[2026-06-26 17:55:31] INFO   | เปิด Browser สำเร็จ
+[2026-06-26 17:55:36] INFO   | กรอกช่อง Username สำเร็จ (พิมพ์ทีละตัว)
+[2026-06-26 17:55:37] INFO   | กรอกช่อง Password สำเร็จ (พิมพ์ทีละตัว)
+[2026-06-26 17:55:37] INFO   | คลิกปุ่ม Login สำเร็จ
+[2026-06-26 17:55:44] INFO   | ล็อกอินสำเร็จ
+[2026-06-26 17:55:56] INFO   | ===== เริ่มสแกนคอร์ส =====
+[2026-06-26 17:55:56] ERROR  | ดึงรายการ Unit ผิดพลาด: cannot switch to a different thread (which happens to have exited)
+[2026-06-26 17:55:56] INFO   | พบ Unit ทั้งหมด 0 หน่วย: []
+[2026-06-26 17:55:56] INFO   | ไม่พบ Unit - อาจยังไม่ได้ล็อกอิน หรือหน้าไม่ถูกต้อง
+[2026-06-26 17:56:01] INFO   | ===== เริ่มสแกนคอร์ส =====
+[2026-06-26 17:56:01] ERROR  | ดึงรายการ Unit ผิดพลาด: cannot switch to a different thread (which happens to have exited)
+[2026-06-26 17:56:01] INFO   | พบ Unit ทั้งหมด 0 หน่วย: []
+[2026-06-26 17:56:01] INFO   | ไม่พบ Unit - อาจยังไม่ได้ล็อกอิน หรือหน้าไม่ถูกต้อง
+[2026-06-26 17:56:03] ERROR  | ล็อกอินผิดพลาด: cannot switch to a different thread (which happens to have exited)
+[2026-06-26 18:00:03] INFO   | เปิด Browser สำเร็จ
+[2026-06-26 18:00:07] INFO   | กรอกช่อง Username สำเร็จ (พิมพ์ทีละตัว)
+[2026-06-26 18:00:08] INFO   | กรอกช่อง Password สำเร็จ (พิมพ์ทีละตัว)
+[2026-06-26 18:00:09] INFO   | คลิกปุ่ม Login สำเร็จ
+[2026-06-26 18:00:15] INFO   | ล็อกอินสำเร็จ
+[2026-06-26 18:00:17] INFO   | ===== เริ่มสแกนคอร์ส =====
+[2026-06-26 18:00:18] INFO   | พบ Unit ทั้งหมด 10 หน่วย: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+[2026-06-26 18:00:18] INFO   | สแกน Unit 1: Meet A Rock Star
+[2026-06-26 18:00:19] INFO   |   EP.1 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:19] INFO   |   EP.2 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:19] INFO   |   EP.3 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:19] INFO   |   EP.4 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:19] INFO   |   EP.5 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:19] INFO   | สแกน Unit 2: Against The Law
+[2026-06-26 18:00:20] INFO   |   EP.1 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:20] INFO   |   EP.2 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:20] INFO   |   EP.3 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:20] INFO   |   EP.4 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:20] INFO   |   EP.5 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:20] INFO   |   EP.6 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:20] INFO   |   EP.7 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:20] INFO   | สแกน Unit 3: At The Restaurant
+[2026-06-26 18:00:22] INFO   |   EP.1 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:22] INFO   |   EP.2 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:22] INFO   |   EP.3 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:22] INFO   |   EP.4 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:22] INFO   |   EP.5 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:22] INFO   | สแกน Unit 4: On A Business Trip
+[2026-06-26 18:00:23] INFO   |   EP.1 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:23] INFO   |   EP.2 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:23] INFO   |   EP.3 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:23] INFO   |   EP.4 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:23] INFO   |   EP.5 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:24] INFO   | สแกน Unit 5: Going Out
+[2026-06-26 18:00:25] INFO   |   EP.1 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:25] INFO   |   EP.2 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:25] INFO   |   EP.3 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:25] INFO   |   EP.4 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:25] INFO   |   EP.5 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:25] INFO   | สแกน Unit 6: About People
+[2026-06-26 18:00:27] INFO   |   EP.1 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:27] INFO   |   EP.2 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:27] INFO   |   EP.3 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:27] INFO   |   EP.4 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:27] INFO   |   EP.5 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:27] INFO   | สแกน Unit 7: For Sale
+[2026-06-26 18:00:28] INFO   |   EP.1 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:28] INFO   |   EP.2 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:28] INFO   |   EP.3 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:28] INFO   |   EP.4 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:28] INFO   |   EP.5 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:29] INFO   | สแกน Unit 8: On The Move
+[2026-06-26 18:00:30] INFO   |   EP.1 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:30] INFO   |   EP.2 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:30] INFO   |   EP.3 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:30] INFO   |   EP.4 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:30] INFO   |   EP.5 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:30] INFO   | สแกน Unit 9: Health And Fitness
+[2026-06-26 18:00:32] INFO   |   EP.1 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:32] INFO   |   EP.2 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:32] INFO   |   EP.3 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:32] INFO   |   EP.4 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:32] INFO   |   EP.5 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:32] INFO   | สแกน Unit 10: Occupations
+[2026-06-26 18:00:33] INFO   |   EP.1 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:33] INFO   |   EP.2 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:33] INFO   |   EP.3 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:33] INFO   |   EP.4 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:33] INFO   |   EP.5 (0/0) → 🔴 Not Watched
+[2026-06-26 18:00:34] INFO   | ===== สแกนคอร์สเสร็จสิ้น =====
+[2026-06-26 18:02:51] INFO   | ===== เริ่มเล่น 1 คลิปที่เลือก =====
+[2026-06-26 18:02:51] INFO   | --- [1/1] Unit 4: On A Business Trip | EP.2 ---
+[2026-06-26 18:02:52] INFO   | คลิกเปิด EP.2
+[2026-06-26 18:02:57] INFO   | พบ YouTube player ใน iframe - รอโหลด metadata
+[2026-06-26 18:02:57] INFO   | โหลดข้อมูลคลิปเสร็จ (ความยาว 34:55)
+[2026-06-26 18:02:57] START  | Unit: Unit 4: On A Business Trip | EP: EP.2 | URL: https://onlinecourse.dusit.ac.th/online/CEFR-A1-S69/review?url=4wvj8Gkmzqo&id=3
+[2026-06-26 18:02:57] INFO   | ความยาวคลิป: 34:55 (2095 วินาที)
+[2026-06-26 18:02:58] INFO   | ตำแหน่งเริ่มต้น: 5.3s จาก 2095s
+[2026-06-26 18:02:58] INFO   | [state] ct=5s/2096s yt=1 ended=False paused=False
+[2026-06-26 18:03:00] INFO   | วิดีโอหยุดที่ 7s - กด Play
+[2026-06-26 18:03:02] INFO   | วิดีโอหยุดที่ 8s - กด Play
+[2026-06-26 18:03:08] INFO   | [state] ct=14s/2096s yt=1 ended=False paused=False
+[2026-06-26 18:03:16] INFO   | ผู้ใช้สั่งหยุดระหว่างเล่นวิดีโอ
+[2026-06-26 18:03:17] END    | Unit: Unit 4: On A Business Trip | EP: EP.2 | เวลา: 00:18 | สถานะ: Stopped | URL: https://onlinecourse.dusit.ac.th/online/CEFR-A1-S69/review?url=4wvj8Gkmzqo&id=3
+[2026-06-26 18:03:19] ERROR  | เล่นวิดีโอผิดพลาด: main thread is not in main loop
+[2026-06-26 18:05:17] INFO   | เปิด Browser สำเร็จ
+[2026-06-26 18:05:21] INFO   | กรอกช่อง Username สำเร็จ (พิมพ์ทีละตัว)
+[2026-06-26 18:05:22] INFO   | กรอกช่อง Password สำเร็จ (พิมพ์ทีละตัว)
+[2026-06-26 18:05:23] INFO   | คลิกปุ่ม Login สำเร็จ
+[2026-06-26 18:05:29] INFO   | ล็อกอินสำเร็จ
+[2026-06-26 18:05:30] INFO   | ===== เริ่มสแกนคอร์ส =====
+[2026-06-26 18:05:30] INFO   | พบ Unit ทั้งหมด 10 หน่วย: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+[2026-06-26 18:05:30] INFO   | สแกน Unit 1: Meet A Rock Star
+[2026-06-26 18:05:34] INFO   |   EP.1 (29/29) → ✅ Completed
+[2026-06-26 18:05:34] INFO   |   EP.2 (34/35) → 🟡 In Progress
+[2026-06-26 18:05:34] INFO   |   EP.3 (30/30) → ✅ Completed
+[2026-06-26 18:05:35] INFO   |   EP.4 (33/33) → ✅ Completed
+[2026-06-26 18:05:35] INFO   |   EP.5 (36/37) → 🟡 In Progress
+[2026-06-26 18:05:37] INFO   | สแกน Unit 2: Against The Law
+[2026-06-26 18:05:38] INFO   |   EP.1 (28/28) → ✅ Completed
+[2026-06-26 18:05:38] INFO   |   EP.2 (27/27) → ✅ Completed
+[2026-06-26 18:05:38] INFO   |   EP.3 (32/32) → ✅ Completed
+[2026-06-26 18:05:38] INFO   |   EP.4 (20/20) → ✅ Completed
+[2026-06-26 18:05:38] INFO   |   EP.5 (27/27) → ✅ Completed
+[2026-06-26 18:05:38] INFO   |   EP.6 (21/21) → ✅ Completed
+[2026-06-26 18:05:38] INFO   |   EP.7 (25/25) → ✅ Completed
+[2026-06-26 18:05:39] INFO   | สแกน Unit 3: At The Restaurant
+[2026-06-26 18:05:40] INFO   |   EP.1 (30/31) → 🟡 In Progress
+[2026-06-26 18:05:40] INFO   |   EP.2 (30/30) → ✅ Completed
+[2026-06-26 18:05:40] INFO   |   EP.3 (35/35) → ✅ Completed
+[2026-06-26 18:05:40] INFO   |   EP.4 (34/35) → 🟡 In Progress
+[2026-06-26 18:05:40] INFO   |   EP.5 (30/30) → ✅ Completed
+[2026-06-26 18:05:40] INFO   | สแกน Unit 4: On A Business Trip
+[2026-06-26 18:05:41] INFO   |   EP.1 (28/29) → 🟡 In Progress
+[2026-06-26 18:05:41] INFO   |   EP.2 (0/31) → 🔴 Not Watched
+[2026-06-26 18:05:41] INFO   |   EP.3 (0/27) → 🔴 Not Watched
+[2026-06-26 18:05:41] INFO   |   EP.4 (0/30) → 🔴 Not Watched
+[2026-06-26 18:05:41] INFO   |   EP.5 (0/22) → 🔴 Not Watched
+[2026-06-26 18:05:42] INFO   | สแกน Unit 5: Going Out
+[2026-06-26 18:05:43] INFO   |   EP.1 (0/32) → 🔴 Not Watched
+[2026-06-26 18:05:43] INFO   |   EP.2 (0/28) → 🔴 Not Watched
+[2026-06-26 18:05:43] INFO   |   EP.3 (0/32) → 🔴 Not Watched
+[2026-06-26 18:05:43] INFO   |   EP.4 (0/32) → 🔴 Not Watched
+[2026-06-26 18:05:43] INFO   |   EP.5 (0/30) → 🔴 Not Watched
+[2026-06-26 18:05:43] INFO   | สแกน Unit 6: About People
+[2026-06-26 18:05:44] INFO   |   EP.1 (0/25) → 🔴 Not Watched
+[2026-06-26 18:05:44] INFO   |   EP.2 (0/30) → 🔴 Not Watched
+[2026-06-26 18:05:44] INFO   |   EP.3 (0/27) → 🔴 Not Watched
+[2026-06-26 18:05:44] INFO   |   EP.4 (0/31) → 🔴 Not Watched
+[2026-06-26 18:05:44] INFO   |   EP.5 (0/31) → 🔴 Not Watched
+[2026-06-26 18:05:44] INFO   | สแกน Unit 7: For Sale
+[2026-06-26 18:05:46] INFO   |   EP.1 (0/32) → 🔴 Not Watched
+[2026-06-26 18:05:46] INFO   |   EP.2 (0/30) → 🔴 Not Watched
+[2026-06-26 18:05:46] INFO   |   EP.3 (0/30) → 🔴 Not Watched
+[2026-06-26 18:05:46] INFO   |   EP.4 (0/29) → 🔴 Not Watched
+[2026-06-26 18:05:46] INFO   |   EP.5 (0/30) → 🔴 Not Watched
+[2026-06-26 18:05:46] INFO   | สแกน Unit 8: On The Move
+[2026-06-26 18:05:47] INFO   |   EP.1 (0/31) → 🔴 Not Watched
+[2026-06-26 18:05:47] INFO   |   EP.2 (0/31) → 🔴 Not Watched
+[2026-06-26 18:05:47] INFO   |   EP.3 (0/32) → 🔴 Not Watched
+[2026-06-26 18:05:47] INFO   |   EP.4 (0/32) → 🔴 Not Watched
+[2026-06-26 18:05:47] INFO   |   EP.5 (0/31) → 🔴 Not Watched
+[2026-06-26 18:05:47] INFO   | สแกน Unit 9: Health And Fitness
+[2026-06-26 18:05:48] INFO   |   EP.1 (0/30) → 🔴 Not Watched
+[2026-06-26 18:05:48] INFO   |   EP.2 (0/32) → 🔴 Not Watched
+[2026-06-26 18:05:48] INFO   |   EP.3 (0/32) → 🔴 Not Watched
+[2026-06-26 18:05:48] INFO   |   EP.4 (0/31) → 🔴 Not Watched
+[2026-06-26 18:05:48] INFO   |   EP.5 (0/27) → 🔴 Not Watched
+[2026-06-26 18:05:49] INFO   | สแกน Unit 10: Occupations
+[2026-06-26 18:05:50] INFO   |   EP.1 (0/32) → 🔴 Not Watched
+[2026-06-26 18:05:50] INFO   |   EP.2 (0/32) → 🔴 Not Watched
+[2026-06-26 18:05:50] INFO   |   EP.3 (0/25) → 🔴 Not Watched
+[2026-06-26 18:05:50] INFO   |   EP.4 (0/34) → 🔴 Not Watched
+[2026-06-26 18:05:50] INFO   |   EP.5 (0/31) → 🔴 Not Watched
+[2026-06-26 18:05:50] INFO   | ===== สแกนคอร์สเสร็จสิ้น =====
+[2026-06-26 18:06:18] INFO   | ===== เริ่มเล่น 1 คลิปที่เลือก =====
+[2026-06-26 18:06:18] INFO   | --- [1/1] Unit 4: On A Business Trip | EP.2 ---
+[2026-06-26 18:06:19] INFO   | คลิกเปิด EP.2
+[2026-06-26 18:06:27] INFO   | พบ YouTube player ใน iframe - รอโหลด metadata
+[2026-06-26 18:06:27] INFO   | โหลดข้อมูลคลิปเสร็จ (ความยาว 31:38)
+[2026-06-26 18:06:27] START  | Unit: Unit 4: On A Business Trip | EP: EP.2 | URL: https://onlinecourse.dusit.ac.th/online/CEFR-A1-S69/review?url=oQqmUiBdp7A&id=23
+[2026-06-26 18:06:27] INFO   | ความยาวคลิป: 31:38 (1898 วินาที)
+[2026-06-26 18:06:28] INFO   | ตำแหน่งเริ่มต้น: 5.9s จาก 1898s
+[2026-06-26 18:06:28] INFO   | [state] ct=6s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:06:38] INFO   | [state] ct=16s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:06:48] INFO   | [state] ct=26s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:06:58] INFO   | [state] ct=36s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:07:09] INFO   | [state] ct=46s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:07:19] INFO   | [state] ct=57s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:07:29] INFO   | [state] ct=67s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:07:39] INFO   | [state] ct=77s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:07:49] INFO   | [state] ct=87s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:07:59] INFO   | [state] ct=97s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:08:09] INFO   | [state] ct=107s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:08:19] INFO   | [state] ct=117s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:08:30] INFO   | [state] ct=127s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:08:40] INFO   | [state] ct=138s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:08:50] INFO   | [state] ct=148s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:09:00] INFO   | [state] ct=158s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:09:10] INFO   | [state] ct=168s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:09:20] INFO   | [state] ct=178s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:09:30] INFO   | [state] ct=188s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:09:40] INFO   | [state] ct=198s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:09:51] INFO   | [state] ct=208s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:10:01] INFO   | [state] ct=219s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:10:11] INFO   | [state] ct=229s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:10:21] INFO   | [state] ct=239s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:10:31] INFO   | [state] ct=249s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:10:41] INFO   | [state] ct=259s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:10:51] INFO   | [state] ct=269s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:11:01] INFO   | [state] ct=279s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:11:11] INFO   | [state] ct=289s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:11:22] INFO   | [state] ct=299s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:11:32] INFO   | [state] ct=310s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:11:42] INFO   | [state] ct=320s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:11:52] INFO   | [state] ct=330s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:12:02] INFO   | [state] ct=340s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:12:12] INFO   | [state] ct=350s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:12:22] INFO   | [state] ct=360s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:12:33] INFO   | [state] ct=370s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:12:43] INFO   | [state] ct=380s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:12:53] INFO   | [state] ct=391s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:13:03] INFO   | [state] ct=401s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:13:13] INFO   | [state] ct=411s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:13:23] INFO   | [state] ct=421s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:13:33] INFO   | [state] ct=431s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:13:43] INFO   | [state] ct=441s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:13:54] INFO   | [state] ct=451s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:14:04] INFO   | [state] ct=461s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:14:14] INFO   | [state] ct=472s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:14:24] INFO   | [state] ct=482s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:14:34] INFO   | [state] ct=492s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:14:44] INFO   | [state] ct=502s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:14:54] INFO   | [state] ct=512s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:15:04] INFO   | [state] ct=522s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:15:15] INFO   | [state] ct=532s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:15:25] INFO   | [state] ct=542s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:15:35] INFO   | [state] ct=553s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:15:45] INFO   | [state] ct=563s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:15:55] INFO   | [state] ct=573s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:16:05] INFO   | [state] ct=583s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:16:15] INFO   | [state] ct=593s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:16:25] INFO   | [state] ct=603s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:16:36] INFO   | [state] ct=613s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:16:46] INFO   | [state] ct=623s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:16:56] INFO   | [state] ct=634s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:17:06] INFO   | [state] ct=644s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:17:16] INFO   | [state] ct=654s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:17:26] INFO   | [state] ct=664s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:17:36] INFO   | [state] ct=674s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:17:46] INFO   | [state] ct=684s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:17:56] INFO   | [state] ct=694s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:18:07] INFO   | [state] ct=704s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:18:17] INFO   | [state] ct=715s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:18:27] INFO   | [state] ct=725s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:18:37] INFO   | [state] ct=735s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:18:47] INFO   | [state] ct=745s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:18:57] INFO   | [state] ct=755s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:19:07] INFO   | [state] ct=765s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:19:17] INFO   | [state] ct=775s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:19:28] INFO   | [state] ct=785s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:19:38] INFO   | [state] ct=796s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:19:48] INFO   | [state] ct=806s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:19:58] INFO   | [state] ct=816s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:20:08] INFO   | [state] ct=826s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:20:18] INFO   | [state] ct=836s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:20:28] INFO   | [state] ct=846s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:20:38] INFO   | [state] ct=856s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:20:48] INFO   | [state] ct=866s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:20:59] INFO   | [state] ct=876s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:21:09] INFO   | [state] ct=887s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:21:19] INFO   | [state] ct=897s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:21:29] INFO   | [state] ct=907s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:21:39] INFO   | [state] ct=917s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:21:49] INFO   | [state] ct=927s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:21:59] INFO   | [state] ct=937s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:22:09] INFO   | [state] ct=947s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:22:20] INFO   | [state] ct=957s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:22:30] INFO   | [state] ct=967s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:22:40] INFO   | [state] ct=978s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:22:50] INFO   | [state] ct=988s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:23:00] INFO   | [state] ct=998s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:23:10] INFO   | [state] ct=1008s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:23:20] INFO   | [state] ct=1018s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:23:30] INFO   | [state] ct=1028s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:23:40] INFO   | [state] ct=1038s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:23:51] INFO   | [state] ct=1048s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:24:01] INFO   | [state] ct=1059s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:24:11] INFO   | [state] ct=1069s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:24:21] INFO   | [state] ct=1079s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:24:31] INFO   | [state] ct=1089s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:24:41] INFO   | [state] ct=1099s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:24:51] INFO   | [state] ct=1109s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:25:01] INFO   | [state] ct=1119s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:25:11] INFO   | [state] ct=1129s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:25:22] INFO   | [state] ct=1139s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:25:32] INFO   | [state] ct=1150s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:25:42] INFO   | [state] ct=1160s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:25:52] INFO   | [state] ct=1170s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:26:02] INFO   | [state] ct=1180s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:26:12] INFO   | [state] ct=1190s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:26:22] INFO   | [state] ct=1200s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:26:32] INFO   | [state] ct=1210s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:26:43] INFO   | [state] ct=1220s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:26:53] INFO   | [state] ct=1230s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:27:03] INFO   | [state] ct=1241s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:27:13] INFO   | [state] ct=1251s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:27:23] INFO   | [state] ct=1261s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:27:33] INFO   | [state] ct=1271s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:27:43] INFO   | [state] ct=1281s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:27:53] INFO   | [state] ct=1291s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:28:03] INFO   | [state] ct=1301s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:28:14] INFO   | [state] ct=1311s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:28:24] INFO   | [state] ct=1322s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:28:34] INFO   | [state] ct=1332s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:28:44] INFO   | [state] ct=1342s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:28:54] INFO   | [state] ct=1352s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:29:04] INFO   | [state] ct=1362s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:29:14] INFO   | [state] ct=1372s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:29:24] INFO   | [state] ct=1382s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:29:34] INFO   | [state] ct=1392s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:29:45] INFO   | [state] ct=1402s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:29:55] INFO   | [state] ct=1413s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:30:05] INFO   | [state] ct=1423s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:30:15] INFO   | [state] ct=1433s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:30:25] INFO   | [state] ct=1443s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:30:35] INFO   | [state] ct=1453s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:30:45] INFO   | [state] ct=1463s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:30:55] INFO   | [state] ct=1473s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:31:05] INFO   | [state] ct=1483s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:31:16] INFO   | [state] ct=1493s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:31:26] INFO   | [state] ct=1504s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:31:36] INFO   | [state] ct=1514s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:31:46] INFO   | [state] ct=1524s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:31:56] INFO   | [state] ct=1534s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:32:06] INFO   | [state] ct=1544s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:32:16] INFO   | [state] ct=1554s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:32:26] INFO   | [state] ct=1564s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:32:37] INFO   | [state] ct=1574s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:32:47] INFO   | [state] ct=1584s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:32:57] INFO   | [state] ct=1595s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:33:07] INFO   | [state] ct=1605s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:33:17] INFO   | [state] ct=1615s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:33:27] INFO   | [state] ct=1625s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:33:37] INFO   | [state] ct=1635s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:33:47] INFO   | [state] ct=1645s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:33:57] INFO   | [state] ct=1655s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:34:08] INFO   | [state] ct=1665s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:34:18] INFO   | [state] ct=1676s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:34:28] INFO   | [state] ct=1686s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:34:38] INFO   | [state] ct=1696s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:34:48] INFO   | [state] ct=1706s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:34:58] INFO   | [state] ct=1716s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:35:08] INFO   | [state] ct=1726s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:35:18] INFO   | [state] ct=1736s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:35:28] INFO   | [state] ct=1746s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:35:39] INFO   | [state] ct=1756s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:35:49] INFO   | [state] ct=1767s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:35:59] INFO   | [state] ct=1777s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:36:09] INFO   | [state] ct=1787s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:36:19] INFO   | [state] ct=1797s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:36:29] INFO   | [state] ct=1807s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:36:39] INFO   | [state] ct=1817s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:36:49] INFO   | [state] ct=1827s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:37:00] INFO   | [state] ct=1837s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:37:10] INFO   | [state] ct=1848s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:37:20] INFO   | [state] ct=1858s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:37:30] INFO   | [state] ct=1868s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:37:40] INFO   | [state] ct=1878s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:37:50] INFO   | [state] ct=1888s/1898s yt=1 ended=False paused=False
+[2026-06-26 18:37:58] INFO   | วิดีโอเล่นจบ (1896/1898s)
+[2026-06-26 18:37:58] END    | Unit: Unit 4: On A Business Trip | EP: EP.2 | เวลา: 31:30 | สถานะ: Success | URL: https://onlinecourse.dusit.ac.th/online/CEFR-A1-S69/review?url=oQqmUiBdp7A&id=23
+[2026-06-26 18:37:58] INFO   | ===== เล่นครบทุกคลิปที่เลือกแล้ว =====
+[2026-06-26 19:20:38] INFO   | เปิด Browser สำเร็จ
+[2026-06-26 19:20:43] INFO   | กรอกช่อง Username สำเร็จ (พิมพ์ทีละตัว)
+[2026-06-26 19:20:44] INFO   | กรอกช่อง Password สำเร็จ (พิมพ์ทีละตัว)
+[2026-06-26 19:20:44] INFO   | คลิกปุ่ม Login สำเร็จ
+[2026-06-26 19:20:51] INFO   | ล็อกอินสำเร็จ
+[2026-06-26 19:20:53] INFO   | ===== เริ่มสแกนคอร์ส =====
+[2026-06-26 19:20:53] INFO   | พบ Unit ทั้งหมด 10 หน่วย: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+[2026-06-26 19:20:53] INFO   | สแกน Unit 1: Meet A Rock Star
+[2026-06-26 19:20:54] INFO   |   EP.1 (29/29) → ✅ Completed
+[2026-06-26 19:20:54] INFO   |   EP.2 (34/35) → 🟡 In Progress
+[2026-06-26 19:20:54] INFO   |   EP.3 (30/30) → ✅ Completed
+[2026-06-26 19:20:54] INFO   |   EP.4 (33/33) → ✅ Completed
+[2026-06-26 19:20:54] INFO   |   EP.5 (36/37) → 🟡 In Progress
+[2026-06-26 19:20:54] INFO   | สแกน Unit 2: Against The Law
+[2026-06-26 19:20:56] INFO   |   EP.1 (28/28) → ✅ Completed
+[2026-06-26 19:20:56] INFO   |   EP.2 (27/27) → ✅ Completed
+[2026-06-26 19:20:56] INFO   |   EP.3 (32/32) → ✅ Completed
+[2026-06-26 19:20:56] INFO   |   EP.4 (20/20) → ✅ Completed
+[2026-06-26 19:20:56] INFO   |   EP.5 (27/27) → ✅ Completed
+[2026-06-26 19:20:56] INFO   |   EP.6 (21/21) → ✅ Completed
+[2026-06-26 19:20:56] INFO   |   EP.7 (25/25) → ✅ Completed
+[2026-06-26 19:20:56] INFO   | สแกน Unit 3: At The Restaurant
+[2026-06-26 19:20:57] INFO   |   EP.1 (30/31) → 🟡 In Progress
+[2026-06-26 19:20:57] INFO   |   EP.2 (30/30) → ✅ Completed
+[2026-06-26 19:20:57] INFO   |   EP.3 (35/35) → ✅ Completed
+[2026-06-26 19:20:57] INFO   |   EP.4 (34/35) → 🟡 In Progress
+[2026-06-26 19:20:57] INFO   |   EP.5 (30/30) → ✅ Completed
+[2026-06-26 19:20:58] INFO   | สแกน Unit 4: On A Business Trip
+[2026-06-26 19:20:59] INFO   |   EP.1 (28/29) → 🟡 In Progress
+[2026-06-26 19:20:59] INFO   |   EP.2 (31/31) → ✅ Completed
+[2026-06-26 19:20:59] INFO   |   EP.3 (0/27) → 🔴 Not Watched
+[2026-06-26 19:20:59] INFO   |   EP.4 (0/30) → 🔴 Not Watched
+[2026-06-26 19:20:59] INFO   |   EP.5 (0/22) → 🔴 Not Watched
+[2026-06-26 19:20:59] INFO   | สแกน Unit 5: Going Out
+[2026-06-26 19:21:00] INFO   |   EP.1 (0/32) → 🔴 Not Watched
+[2026-06-26 19:21:00] INFO   |   EP.2 (0/28) → 🔴 Not Watched
+[2026-06-26 19:21:00] INFO   |   EP.3 (0/32) → 🔴 Not Watched
+[2026-06-26 19:21:00] INFO   |   EP.4 (0/32) → 🔴 Not Watched
+[2026-06-26 19:21:00] INFO   |   EP.5 (0/30) → 🔴 Not Watched
+[2026-06-26 19:21:01] INFO   | สแกน Unit 6: About People
+[2026-06-26 19:21:02] INFO   |   EP.1 (0/25) → 🔴 Not Watched
+[2026-06-26 19:21:02] INFO   |   EP.2 (0/30) → 🔴 Not Watched
+[2026-06-26 19:21:02] INFO   |   EP.3 (0/27) → 🔴 Not Watched
+[2026-06-26 19:21:02] INFO   |   EP.4 (0/31) → 🔴 Not Watched
+[2026-06-26 19:21:02] INFO   |   EP.5 (0/31) → 🔴 Not Watched
+[2026-06-26 19:21:02] INFO   | สแกน Unit 7: For Sale
+[2026-06-26 19:21:03] INFO   |   EP.1 (0/32) → 🔴 Not Watched
+[2026-06-26 19:21:03] INFO   |   EP.2 (0/30) → 🔴 Not Watched
+[2026-06-26 19:21:03] INFO   |   EP.3 (0/30) → 🔴 Not Watched
+[2026-06-26 19:21:03] INFO   |   EP.4 (0/29) → 🔴 Not Watched
+[2026-06-26 19:21:03] INFO   |   EP.5 (0/30) → 🔴 Not Watched
+[2026-06-26 19:21:04] INFO   | สแกน Unit 8: On The Move
+[2026-06-26 19:21:05] INFO   |   EP.1 (0/31) → 🔴 Not Watched
+[2026-06-26 19:21:05] INFO   |   EP.2 (0/31) → 🔴 Not Watched
+[2026-06-26 19:21:05] INFO   |   EP.3 (0/32) → 🔴 Not Watched
+[2026-06-26 19:21:05] INFO   |   EP.4 (0/32) → 🔴 Not Watched
+[2026-06-26 19:21:05] INFO   |   EP.5 (0/31) → 🔴 Not Watched
+[2026-06-26 19:21:05] INFO   | สแกน Unit 9: Health And Fitness
+[2026-06-26 19:21:06] INFO   |   EP.1 (0/30) → 🔴 Not Watched
+[2026-06-26 19:21:06] INFO   |   EP.2 (0/32) → 🔴 Not Watched
+[2026-06-26 19:21:06] INFO   |   EP.3 (0/32) → 🔴 Not Watched
+[2026-06-26 19:21:06] INFO   |   EP.4 (0/31) → 🔴 Not Watched
+[2026-06-26 19:21:06] INFO   |   EP.5 (0/27) → 🔴 Not Watched
+[2026-06-26 19:21:06] INFO   | สแกน Unit 10: Occupations
+[2026-06-26 19:21:08] INFO   |   EP.1 (0/32) → 🔴 Not Watched
+[2026-06-26 19:21:08] INFO   |   EP.2 (0/32) → 🔴 Not Watched
+[2026-06-26 19:21:08] INFO   |   EP.3 (0/25) → 🔴 Not Watched
+[2026-06-26 19:21:08] INFO   |   EP.4 (0/34) → 🔴 Not Watched
+[2026-06-26 19:21:08] INFO   |   EP.5 (0/31) → 🔴 Not Watched
+[2026-06-26 19:21:08] INFO   | ===== สแกนคอร์สเสร็จสิ้น =====
+[2026-06-26 20:37:24] INFO   | เปิด Browser สำเร็จ
+[2026-06-26 20:37:29] INFO   | กรอกช่อง Username สำเร็จ (พิมพ์ทีละตัว)
+[2026-06-26 20:37:30] INFO   | กรอกช่อง Password สำเร็จ (พิมพ์ทีละตัว)
+[2026-06-26 20:37:31] INFO   | คลิกปุ่ม Login สำเร็จ
+[2026-06-26 20:37:37] INFO   | ล็อกอินสำเร็จ
+[2026-06-26 20:37:38] INFO   | ===== เริ่มสแกนคอร์ส =====
+[2026-06-26 20:37:38] INFO   | พบ Unit ทั้งหมด 10 หน่วย: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+[2026-06-26 20:37:38] INFO   | สแกน Unit 1: Meet A Rock Star
+[2026-06-26 20:37:39] INFO   |   EP.1 (29/29) → ✅ Completed
+[2026-06-26 20:37:39] INFO   |   EP.2 (34/35) → 🟡 In Progress
+[2026-06-26 20:37:39] INFO   |   EP.3 (30/30) → ✅ Completed
+[2026-06-26 20:37:39] INFO   |   EP.4 (33/33) → ✅ Completed
+[2026-06-26 20:37:39] INFO   |   EP.5 (36/37) → 🟡 In Progress
+[2026-06-26 20:37:40] INFO   | สแกน Unit 2: Against The Law
+[2026-06-26 20:37:42] INFO   |   EP.1 (28/28) → ✅ Completed
+[2026-06-26 20:37:42] INFO   |   EP.2 (27/27) → ✅ Completed
+[2026-06-26 20:37:42] INFO   |   EP.3 (32/32) → ✅ Completed
+[2026-06-26 20:37:42] INFO   |   EP.4 (20/20) → ✅ Completed
+[2026-06-26 20:37:42] INFO   |   EP.5 (27/27) → ✅ Completed
+[2026-06-26 20:37:42] INFO   |   EP.6 (21/21) → ✅ Completed
+[2026-06-26 20:37:42] INFO   |   EP.7 (25/25) → ✅ Completed
+[2026-06-26 20:37:42] INFO   | สแกน Unit 3: At The Restaurant
+[2026-06-26 20:37:44] INFO   |   EP.1 (30/31) → 🟡 In Progress
+[2026-06-26 20:37:44] INFO   |   EP.2 (30/30) → ✅ Completed
+[2026-06-26 20:37:44] INFO   |   EP.3 (35/35) → ✅ Completed
+[2026-06-26 20:37:44] INFO   |   EP.4 (34/35) → 🟡 In Progress
+[2026-06-26 20:37:44] INFO   |   EP.5 (30/30) → ✅ Completed
+[2026-06-26 20:37:44] INFO   | สแกน Unit 4: On A Business Trip
+[2026-06-26 20:37:46] INFO   |   EP.1 (28/29) → 🟡 In Progress
+[2026-06-26 20:37:46] INFO   |   EP.2 (31/31) → ✅ Completed
+[2026-06-26 20:37:46] INFO   |   EP.3 (0/27) → 🔴 Not Watched
+[2026-06-26 20:37:46] INFO   |   EP.4 (0/30) → 🔴 Not Watched
+[2026-06-26 20:37:46] INFO   |   EP.5 (0/22) → 🔴 Not Watched
+[2026-06-26 20:37:46] INFO   | สแกน Unit 5: Going Out
+[2026-06-26 20:37:48] INFO   |   EP.1 (0/32) → 🔴 Not Watched
+[2026-06-26 20:37:48] INFO   |   EP.2 (0/28) → 🔴 Not Watched
+[2026-06-26 20:37:48] INFO   |   EP.3 (0/32) → 🔴 Not Watched
+[2026-06-26 20:37:48] INFO   |   EP.4 (0/32) → 🔴 Not Watched
+[2026-06-26 20:37:48] INFO   |   EP.5 (0/30) → 🔴 Not Watched
+[2026-06-26 20:37:49] INFO   | สแกน Unit 6: About People
+[2026-06-26 20:37:50] INFO   |   EP.1 (0/25) → 🔴 Not Watched
+[2026-06-26 20:37:50] INFO   |   EP.2 (0/30) → 🔴 Not Watched
+[2026-06-26 20:37:50] INFO   |   EP.3 (0/27) → 🔴 Not Watched
+[2026-06-26 20:37:50] INFO   |   EP.4 (0/31) → 🔴 Not Watched
+[2026-06-26 20:37:50] INFO   |   EP.5 (0/31) → 🔴 Not Watched
+[2026-06-26 20:37:51] INFO   | สแกน Unit 7: For Sale
+[2026-06-26 20:37:52] INFO   |   EP.1 (0/32) → 🔴 Not Watched
+[2026-06-26 20:37:52] INFO   |   EP.2 (0/30) → 🔴 Not Watched
+[2026-06-26 20:37:52] INFO   |   EP.3 (0/30) → 🔴 Not Watched
+[2026-06-26 20:37:52] INFO   |   EP.4 (0/29) → 🔴 Not Watched
+[2026-06-26 20:37:52] INFO   |   EP.5 (0/30) → 🔴 Not Watched
+[2026-06-26 20:37:53] INFO   | สแกน Unit 8: On The Move
+[2026-06-26 20:37:55] INFO   |   EP.1 (0/31) → 🔴 Not Watched
+[2026-06-26 20:37:55] INFO   |   EP.2 (0/31) → 🔴 Not Watched
+[2026-06-26 20:37:55] INFO   |   EP.3 (0/32) → 🔴 Not Watched
+[2026-06-26 20:37:55] INFO   |   EP.4 (0/32) → 🔴 Not Watched
+[2026-06-26 20:37:55] INFO   |   EP.5 (0/31) → 🔴 Not Watched
+[2026-06-26 20:37:55] INFO   | สแกน Unit 9: Health And Fitness
+[2026-06-26 20:37:57] INFO   |   EP.1 (0/30) → 🔴 Not Watched
+[2026-06-26 20:37:57] INFO   |   EP.2 (0/32) → 🔴 Not Watched
+[2026-06-26 20:37:57] INFO   |   EP.3 (0/32) → 🔴 Not Watched
+[2026-06-26 20:37:57] INFO   |   EP.4 (0/31) → 🔴 Not Watched
+[2026-06-26 20:37:57] INFO   |   EP.5 (0/27) → 🔴 Not Watched
+[2026-06-26 20:37:57] INFO   | สแกน Unit 10: Occupations
+[2026-06-26 20:37:59] INFO   |   EP.1 (0/32) → 🔴 Not Watched
+[2026-06-26 20:37:59] INFO   |   EP.2 (0/32) → 🔴 Not Watched
+[2026-06-26 20:37:59] INFO   |   EP.3 (0/25) → 🔴 Not Watched
+[2026-06-26 20:37:59] INFO   |   EP.4 (0/34) → 🔴 Not Watched
+[2026-06-26 20:37:59] INFO   |   EP.5 (0/31) → 🔴 Not Watched
+[2026-06-26 20:37:59] INFO   | ===== สแกนคอร์สเสร็จสิ้น =====
+[2026-06-26 20:38:21] INFO   | ===== เริ่มเล่น 33 คลิปที่เลือก =====
+[2026-06-26 20:38:21] INFO   | --- [1/33] Unit 4: On A Business Trip | EP.3 ---
+[2026-06-26 20:38:23] INFO   | คลิกเปิด EP.3
+[2026-06-26 20:38:29] INFO   | พบ YouTube player ใน iframe - รอโหลด metadata
+[2026-06-26 20:38:29] INFO   | โหลดข้อมูลคลิปเสร็จ (ความยาว 27:26)
+[2026-06-26 20:38:29] START  | Unit: Unit 4: On A Business Trip | EP: EP.3 | URL: https://onlinecourse.dusit.ac.th/online/CEFR-A1-S69/review?url=MrMSVzrXolA&id=24
+[2026-06-26 20:38:29] INFO   | ความยาวคลิป: 27:26 (1647 วินาที)
+[2026-06-26 20:38:31] INFO   | ตำแหน่งเริ่มต้น: 5.2s จาก 1647s
+[2026-06-26 20:38:31] INFO   | [state] ct=5s/1647s yt=1 ended=False paused=False
+[2026-06-26 20:38:36] INFO   | ผู้ใช้สั่งหยุดระหว่างเล่นวิดีโอ
+[2026-06-26 20:38:37] END    | Unit: Unit 4: On A Business Trip | EP: EP.3 | เวลา: 00:06 | สถานะ: Stopped | URL: https://onlinecourse.dusit.ac.th/online/CEFR-A1-S69/review?url=MrMSVzrXolA&id=24
+[2026-06-26 20:38:39] ERROR  | เล่นวิดีโอผิดพลาด: main thread is not in main loop
